@@ -22,7 +22,8 @@ Focused on creating **clean code** and **smooth user experiences** with React.js
 - [**Appie**](https://appie-mohandd.netlify.app/)
 
 
----
+## 📊 GitHub Stats
+![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
 
 
 ## 📫 Connect with me

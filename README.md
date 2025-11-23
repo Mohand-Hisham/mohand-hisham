@@ -16,6 +16,7 @@ Focused on creating **clean code** and **smooth user experiences** with React.js
 ---
 
 ## 📂 Featured Projects
+- [**Portfolio**](https://portfolio-mohand.netlify.app/)
 - [**OmniFood**](https://omnifood-mohandd.netlify.app/)
 - [**AI-Resume-Analayzer**](https://github.com/Mohand-Hisham/ai-resume-analyzer)
 - [**Appie**](https://appie-mohandd.netlify.app/)

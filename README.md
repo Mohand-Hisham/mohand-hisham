@@ -11,13 +11,13 @@
   <a href="mailto:mohandhisham4@gmail.com">Email</a>
 </p>
 
-I build responsive web apps with React and Next.js, with a focus on clean components, readable code and fast, accessible interfaces. I am looking for a **front-end internship in Cairo, Egypt**.
+I build responsive web apps with React and Next.js, with a focus on clean components and readable code. I am looking for a **front-end internship in Cairo, Egypt**.
 
 ## Featured projects
 
 | Project | What it is | Built with | Links |
 | --- | --- | --- | --- |
-| **Portfolio** | My personal site: about, services, projects, a working contact form, light and dark mode. | Next.js, Tailwind CSS | [Live](https://portfolio-puce-tau-26.vercel.app/) · [Code](https://github.com/Mohand-Hisham/Portfolio) |
+| **Portfolio** | My personal site: about, services, projects, a contact form, light and dark mode. | Next.js, Tailwind CSS | [Live](https://portfolio-puce-tau-26.vercel.app/) · [Code](https://github.com/Mohand-Hisham/Portfolio) |
 | **PrimeWheels** | Electric-car storefront with search, filters, side-by-side comparison, favorites and a demo checkout. | React, TanStack Start, TypeScript, Tailwind CSS | [Live](https://prime-wheels.mohandhisham4-b15.workers.dev/) · [Code](https://github.com/Mohand-Hisham/prime-wheels) |
 | **TrendLama** | Clothing store with category filtering, product pages, a persistent cart and a validated multi-step checkout. | Next.js, TypeScript, Tailwind CSS, Zustand, Zod | [Live](https://trendlama-shop.vercel.app/) · [Code](https://github.com/Mohand-Hisham/trendlama-shop) |
 | **Mavens Solution** | Marketing site for a lead-generation service, with a contact form that sends email through a serverless function. | React, Vite, TypeScript, Tailwind CSS, Supabase | [Live](https://mavens-solution.vercel.app/) · [Code](https://github.com/Mohand-Hisham/Mavens-solution) |

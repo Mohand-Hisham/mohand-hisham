@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Mohanad Hisham</h1>
 
 <p align="center">
-  <b>Front-End Developer</b> · React · Next.js · TypeScript<br/>
+  <b>Full-Stack Developer</b> · React · Next.js · Node.js · MongoDB<br/>
   Cairo, Egypt · Computer Science graduate, Ain Shams University (2025)
 </p>
 
@@ -11,7 +11,7 @@
   <a href="mailto:mohandhisham4@gmail.com">Email</a>
 </p>
 
-I'm a front-end developer building responsive web apps with React and Next.js, with a focus on clean components and readable code. I'm now learning backend development to grow into a **full-stack developer**.
+I'm a full-stack developer. I build responsive web apps with React and Next.js and back ends with Node.js, Express and MongoDB, with a focus on clean components and readable code.
 
 ## Featured projects
 
@@ -25,11 +25,12 @@ I'm a front-end developer building responsive web apps with React and Next.js, w
 ## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux,vite,supabase,git,github,vercel,postman,vscode&perline=8" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Redux, Vite, Supabase, Git, GitHub, Vercel, Postman, VS Code" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux,nodejs,express,mongodb,vite,supabase,git,github,vercel,postman,vscode&perline=9" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Redux, Node.js, Express, MongoDB, Vite, Supabase, Git, GitHub, Vercel, Postman, VS Code" />
 </p>
 
 - **Languages:** HTML5, CSS3, JavaScript (ES6+), TypeScript
 - **Front end:** React, Next.js, Tailwind CSS, shadcn/ui, Redux, Zustand, React Hook Form, Zod
+- **Back end:** Node.js, Express, MongoDB
 - **Data and APIs:** REST APIs, Axios, Supabase, Postman
 - **Tooling and deployment:** Git, GitHub, Vite, VS Code, Chrome DevTools, Vercel, Cloudflare Workers
 

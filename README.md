@@ -11,7 +11,7 @@
   <a href="mailto:mohandhisham4@gmail.com">Email</a>
 </p>
 
-I build responsive web apps with React and Next.js, with a focus on clean components and readable code. I am looking for a **front-end internship in Cairo, Egypt**.
+I'm a front-end developer building responsive web apps with React and Next.js, with a focus on clean components and readable code. I'm now learning backend development to grow into a **full-stack developer**.
 
 ## Featured projects
 

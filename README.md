@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Mohanad Hisham</h1>
 
 <p align="center">
-  <b>Full-Stack Developer</b> · React · Next.js · Node.js · MongoDB<br/>
+  <b>Full-Stack Developer</b> · React · Next.js · TypeScript · Node.js · MongoDB<br/>
   Cairo, Egypt · Computer Science graduate, Ain Shams University (2025)
 </p>
 
